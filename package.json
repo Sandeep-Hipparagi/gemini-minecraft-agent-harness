@@ -70,13 +70,8 @@
     "globals": "^17.13.0",
     "prettier": "^3.9.10"
   },
-  "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/yc-software/minecraft-agent-harness.git"
-  },
-  "homepage": "https://github.com/yc-software/minecraft-agent-harness#readme",
+  "homepage": "https://github.com/Sandeep-Hipparagi/gemini-minecraft-agent-harness#readme",
   "bugs": {
-    "url": "https://github.com/yc-software/minecraft-agent-harness/issues"
+    "url": "https://github.com/Sandeep-Hipparagi/gemini-minecraft-agent-harness/issues"
   }
 }
